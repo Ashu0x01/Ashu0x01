@@ -1,6 +1,6 @@
 <img src="./header.png" width="100%" alt="Aashish • Python and web security">
 
-I’m a computer science student interested in how small changes affect a system. I build tools in Python and use PortSwigger labs to study how web applications handle requests, sessions and access control.
+I’m a computer science student interested in how small changes affect a system. I build tools in Python and study how web applications handle requests, sessions and access control.
 
 ### [File Integrity Monitor](https://github.com/Ashu0x01/file-integrity-monitor)
 
